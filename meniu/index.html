@@ -16,6 +16,7 @@ html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--tx);font:400 16px/1.45 Nunito,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 .hero{position:relative;text-align:center;padding:58px 16px 22px;border-bottom:4px solid var(--y)}
 .hero h1{font:900 clamp(52px,15vw,96px)/1 Fraunces,Georgia,serif;letter-spacing:0;text-transform:uppercase;color:var(--y)}
+.loc{margin-top:6px;font:800 clamp(14px,4vw,18px)/1.2 Nunito,Arial,sans-serif;letter-spacing:4px;color:var(--y)}
 .hero p{margin-top:12px;font:700 clamp(15px,4vw,19px)/1.2 Nunito,Arial,sans-serif;letter-spacing:.5px;color:var(--tx)}
 .hero p i{font-style:normal;color:var(--y);margin:0 6px}
 .lang{position:absolute;top:12px;right:max(12px,env(safe-area-inset-right,0px));display:flex;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--panel)}
@@ -85,7 +86,7 @@ footer{text-align:center;color:var(--mut);font-size:13px;padding:6px 16px 36px}
 <symbol id="platter" viewBox="0 0 64 64"><ellipse cx="32" cy="40" rx="28" ry="14" fill="#efe6d2"/><g fill="#e0902a" stroke="#a85f14" stroke-width="1.5"><rect x="12" y="24" width="26" height="9" rx="4.5" transform="rotate(-16 25 28)"/><rect x="26" y="26" width="26" height="9" rx="4.5" transform="rotate(10 39 30)"/></g><g fill="#f7c93c"><rect x="18" y="36" width="5" height="16" rx="2" transform="rotate(-60 20 44)"/><rect x="28" y="38" width="5" height="16" rx="2" transform="rotate(-80 30 46)"/><rect x="38" y="36" width="5" height="16" rx="2" transform="rotate(-100 40 44)"/></g></symbol>
 </defs></svg>
 
-<header class="hero"><div class="lang" id="lang" role="group" aria-label="Limba / Language"><button type="button" data-l="ro">RO</button><button type="button" data-l="en">EN</button></div><h1>Gurmand</h1><p id="tag">Meniu<i>•</i>Valori nutriționale<i>•</i>Alergeni</p></header>
+<header class="hero"><div class="lang" id="lang" role="group" aria-label="Limba / Language"><button type="button" data-l="ro">RO</button><button type="button" data-l="en">EN</button></div><h1>Gurmand</h1><div class="loc">– PUTNA –</div><p id="tag">Meniu<i>•</i>Valori nutriționale<i>•</i>Alergeni</p></header>
 <div class="bar"><div class="wrap">
 <div class="row"><input class="search" id="q" type="search" placeholder="Caută un produs" autocomplete="off" aria-label="Caută"></div>
 <div class="chips" id="cats"></div>
