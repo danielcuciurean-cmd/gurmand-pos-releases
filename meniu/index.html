@@ -21,6 +21,41 @@ body{background:var(--bg);color:var(--tx);font:400 16px/1.45 Nunito,Arial,sans-s
 .callfab{position:fixed;z-index:20;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:8px;background:#2fbf5a;color:#fff;padding:13px 20px;border-radius:30px;font:800 17px Nunito,Arial,sans-serif;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.55)}
 .callfab:active{transform:scale(.96)}
 footer{padding-bottom:90px !important}
+
+/* stil lista (v5) */
+.wrap{max-width:820px}
+.cat2{scroll-margin-top:70px;display:flex;align-items:center;gap:12px;margin:34px 0 6px}
+.cat2 .bk{flex:none;width:5px;height:34px;border-radius:3px;background:var(--y)}
+.cat2 h2{font:700 30px/1.1 Fraunces,Georgia,serif;margin:0}
+.cat2 .ln{flex:1;height:1px;background:var(--line)}
+.cat2 .no{font:500 18px Fraunces,Georgia,serif;color:var(--mut)}
+.list2{display:block}
+.it{border-bottom:1px solid var(--line)}
+.row2{display:flex;align-items:center;gap:14px;padding:16px 0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ph{flex:none;width:84px;height:84px;border-radius:14px;background:#221d0c;display:grid;place-items:center;border:1px solid #2f2810}
+.ph svg{width:58px;height:58px}
+.mid{flex:1;min-width:0}
+.nm2{font:600 20px/1.2 Fraunces,Georgia,serif}
+.ds{margin-top:4px;color:var(--mut);font:500 15px/1.35 Nunito,sans-serif;}
+.ds .dt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ds .ex{display:block;margin-top:2px;color:var(--y);font-weight:700;font-size:14px}
+.pc{margin-top:6px;font:700 20px Fraunces,Georgia,serif;color:var(--y)}
+.mid .post{margin-top:6px}
+.pl{flex:none;position:relative;width:42px;height:42px;border-radius:50%;background:#1b2a4a;border:1px solid #2c416d}
+.pl{background:transparent !important;border:1.5px solid #3a3a3a !important}
+.pl:before{content:"";position:absolute;left:50%;top:50%;width:10px;height:10px;margin:-8px 0 0 -5px;border-right:2.5px solid var(--y);border-bottom:2.5px solid var(--y);transform:rotate(45deg);transition:transform .2s}
+.it.open .pl:before{transform:rotate(-135deg);margin-top:-3px}
+.det{display:none;padding:0 0 18px;flex-direction:column;gap:12px}
+.it.open .det{display:flex}
+.inc2{display:flex;flex-direction:column;gap:10px;border:1px dashed #5a4a10;border-radius:12px;padding:12px}
+.inc2 .ir{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.inc2 .il{flex:0 0 100%;font:800 12px Nunito,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:var(--y)}
+.chp{border:1px solid var(--line);background:var(--panel);color:var(--tx);font:700 13.5px Nunito,sans-serif;padding:3px 11px;border-radius:14px}
+.chp b{color:var(--y);margin-left:3px}
+.chp.g{border-color:#2e5a34;background:#122015;color:#8fd9a3}
+.chp.s{color:var(--mut);font-weight:600}
+.deliv{display:inline-block;margin-top:10px;padding:5px 14px;border:1px solid #5a4a10;background:#241d08;border-radius:16px;color:#ffe08a;font:600 14.5px Nunito,Arial,sans-serif}
+.deliv b{color:var(--y);font-weight:800}
 .hero p{margin-top:12px;font:700 clamp(15px,4vw,19px)/1.2 Nunito,Arial,sans-serif;letter-spacing:.5px;color:var(--tx)}
 .hero p i{font-style:normal;color:var(--y);margin:0 6px}
 .lang{position:absolute;top:12px;right:max(12px,env(safe-area-inset-right,0px));display:flex;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--panel)}
@@ -75,6 +110,11 @@ main{padding:6px 14px 30px}
 .empty{text-align:center;color:var(--mut);padding:40px 0}
 .note{margin-top:30px;padding:14px 16px;border-left:4px solid var(--y);background:var(--panel);font-size:14px;color:#d9d5c8}
 footer{text-align:center;color:var(--mut);font-size:13px;padding:6px 16px 36px}
+.hero{display:flex;flex-direction:column;align-items:center;gap:14px}
+.hero>h1,.hero>.loc,.hero>.tel,.hero>.deliv,.hero>p{margin:0}
+.hero>h1{line-height:.95}
+.chips{justify-content:center;margin-top:0}
+.bar{padding-top:14px;padding-bottom:14px}
 </style>
 </head>
 <body>
@@ -90,9 +130,9 @@ footer{text-align:center;color:var(--mut);font-size:13px;padding:6px 16px 36px}
 <symbol id="platter" viewBox="0 0 64 64"><ellipse cx="32" cy="40" rx="28" ry="14" fill="#efe6d2"/><g fill="#e0902a" stroke="#a85f14" stroke-width="1.5"><rect x="12" y="24" width="26" height="9" rx="4.5" transform="rotate(-16 25 28)"/><rect x="26" y="26" width="26" height="9" rx="4.5" transform="rotate(10 39 30)"/></g><g fill="#f7c93c"><rect x="18" y="36" width="5" height="16" rx="2" transform="rotate(-60 20 44)"/><rect x="28" y="38" width="5" height="16" rx="2" transform="rotate(-80 30 46)"/><rect x="38" y="36" width="5" height="16" rx="2" transform="rotate(-100 40 44)"/></g></symbol>
 </defs></svg>
 
-<header class="hero"><div class="lang" id="lang" role="group" aria-label="Limba / Language"><button type="button" data-l="ro">RO</button><button type="button" data-l="en">EN</button></div><h1>Gurmand</h1><div class="loc">– PUTNA –</div><a class="tel" href="tel:+40734341346"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg>0734 341 346</a><p id="tag">Meniu<i>•</i>Valori nutriționale<i>•</i>Alergeni</p></header>
+<header class="hero"><div class="lang" id="lang" role="group" aria-label="Limba / Language"><button type="button" data-l="ro">RO</button><button type="button" data-l="en">EN</button></div><h1>Gurmand</h1><div class="loc">– PUTNA –</div><a class="tel" href="tel:+40734341346"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg>0734 341 346</a><div class="deliv" id="deliv"></div><p id="tag">Meniu<i>•</i>Valori nutriționale<i>•</i>Alergeni</p></header>
 <div class="bar"><div class="wrap">
-<div class="row"><input class="search" id="q" type="search" placeholder="Caută un produs" autocomplete="off" aria-label="Caută"></div>
+<input id="q" type="hidden" value="">
 <div class="chips" id="cats"></div>
 </div></div>
 <main class="wrap"><div id="list"></div>
@@ -126,7 +166,7 @@ ro:{tag:"Meniu<i>•</i>Valori nutriționale<i>•</i>Alergeni",search:"Caută u
 inc1:"Sosul este la alegere (80 g): ",inc2:"Vine cu cartofi pai. Schimbă cartofii contra cost:",
 sauceList:"sosul casei, sos de roșii, ketchup, sweet chilli, sriracha, sos ranch, sos danez sau sos cheddar.",
 fries:[["Cartofi cu cheddar și jalapeno","+6 lei"],["Cartofi cu parmezan și usturoi","+6 lei"],["Cartofi wedges","+4 lei"],["Cartofi dulci","+4 lei"],["Cartofi dippers","+4 lei"]],
-sauceNote:"Alege-le la meniuri sau separat. Sosul inclus la meniu poate fi schimbat cu oricare alt sos.",post:"De post",call:"Sună",postNote:"Pentru post alege sosurile marcate „De post”. Sosurile ranch și cheddar conțin lapte.",
+sauceNote:"Alege-le la meniuri sau separat. Sosul inclus la meniu poate fi schimbat cu oricare alt sos.",post:"De post",call:"Sună",deliv:"Livrări <b>vineri – duminică</b>, 12:00 – 21:00",rot:"Prin rotație: ",incLine:"Include cartofi pai și sos la alegere",incT:"Include",friesInc:"Cartofi pai 200 g",sauceInc:"Sos 80 g",swapT:"Schimbi cartofii (+ lei)",pickT:"Sosuri la alegere",fshort:["Cheddar & jalapeno","Parmezan & usturoi","Wedges","Dulci","Dippers"],postNote:"Pentru post alege sosurile marcate „De post”. Sosurile ranch și cheddar conțin lapte.",
 soupSmall:"Gătită zilnic, prin rotație",soupRot:"Ciorbe în rotație",soupAl:"Variabili în funcție de ciorba zilei",soupInc:"Alergenii și valorile nutriționale se schimbă de la o ciorbă la alta. Întreabă casierul ce ciorbă e azi și ce conține.",
 note:"<b>Important:</b> ingredientele, gramajele, alergenii și valorile nutriționale sunt <b>aproximative</b>, calculate pentru o porție. Rețetele pot varia ușor. Dacă ai alergii sau intoleranțe, spune-ne înainte să comanzi.",
 foot:"Prețuri în lei, TVA inclus.",empty:"Niciun produs găsit.",title:"Gurmand – Meniu"},
@@ -134,7 +174,7 @@ en:{tag:"Menu<i>•</i>Nutrition<i>•</i>Allergens",search:"Search a product",p
 inc1:"Choose your sauce (80 g): ",inc2:"Comes with shoestring fries. Swap the fries for an extra charge:",
 sauceList:"house sauce, tomato sauce, ketchup, sweet chilli, sriracha, ranch sauce, Danish sauce or cheddar sauce.",
 fries:[["Fries with cheddar & jalapeño","+6 lei"],["Fries with parmesan & garlic","+6 lei"],["Potato wedges","+4 lei"],["Sweet potato fries","+4 lei"],["Potato dippers","+4 lei"]],
-sauceNote:"Order them with your meal or on their own. The sauce included in a meal can be swapped for any other sauce.",post:"Fasting-friendly",call:"Call",postNote:"For fasting, choose the sauces marked “Fasting-friendly”. Ranch and cheddar sauces contain milk.",
+sauceNote:"Order them with your meal or on their own. The sauce included in a meal can be swapped for any other sauce.",post:"Fasting-friendly",call:"Call",deliv:"Delivery <b>Friday – Sunday</b>, 12:00 – 21:00",rot:"In rotation: ",incLine:"Includes fries and a sauce of your choice",incT:"Includes",friesInc:"Shoestring fries 200 g",sauceInc:"Sauce 80 g",swapT:"Swap the fries (+ lei)",pickT:"Sauces to choose from",fshort:["Cheddar & jalapeño","Parmesan & garlic","Wedges","Sweet potato","Dippers"],postNote:"For fasting, choose the sauces marked “Fasting-friendly”. Ranch and cheddar sauces contain milk.",
 soupSmall:"Cooked daily, in rotation",soupRot:"Soups in rotation",soupAl:"Vary depending on the soup of the day",soupInc:"Allergens and nutrition values change from one soup to another. Ask the cashier which soup is on today and what it contains.",
 note:"<b>Important:</b> ingredients, weights, allergens and nutrition values are <b>approximate</b>, calculated per portion. Recipes may vary slightly. If you have allergies or intolerances, please tell us before you order.",
 foot:"Prices in lei, VAT included.",empty:"No products found.",title:"Gurmand – Menu"}
@@ -149,51 +189,60 @@ try{const h=(location.hash||"").replace("#","");if(h==="en"||h==="ro")lang=h;els
 const T=k=>UI[lang][k];
 const L=s=>lang==="en"&&EN[s]?EN[s]:s;
 const alName=a=>lang==="en"?(ENAL[a]||L(AL[a])):AL[a];
-const names=["Toate",...D.cats.map(c=>c.c),CIORBA,SAUCE_CAT];
+const names=[...D.cats.map(c=>c.c),CIORBA,SAUCE_CAT];
 const chips=al=>al.length?al.map(a=>`<span>${alName(a)}</span>`).join(""):`<span class="ok">${T("none")}</span>`;
 const nut=i=>`<div class="nut"><div class="kc"><strong>${i.k}</strong><span>${T("kcal")}</span></div><div><strong>${i.f} g</strong><span>${T("fat")}</span></div><div><strong>${i.c} g</strong><span>${T("carb")}</span></div><div><strong>${i.pr} g</strong><span>${T("prot")}</span></div><div><strong>${i.s} g</strong><span>${T("salt")}</span></div></div>`;
 const icon=n=>`<div class="ic"><svg><use href="#${n}"/></svg></div>`;
+const BTN='<span class="pl" aria-hidden="true"></span>';
+function row(ic,name,desc,price,badge,det){
+ return `<article class="it"><div class="row2" role="button" tabindex="0" aria-expanded="false"><div class="ph">${icon(ic)}</div><div class="mid"><div class="nm2">${name}</div><div class="ds">${desc}</div>${badge||""}${price?`<div class="pc">${price}</div>`:""}</div>${BTN}</div><div class="det">${det}</div></article>`;
+}
 function card(i){
- return `<article class="card"><div class="top">${icon(i.i)}<div class="nm">${L(i.n)}<small>${T("portion")} ~${i.w} g${i.inc?T("sauce80"):""}</small>${i.post?`<span class="post"><i></i>${L(i.b||"De post")}</span>`:""}</div>${i.p?`<div class="pr">${i.p} ${T("lei")}</div>`:""}</div>
- <div><div class="h">${T("ingr")}</div><div class="ing">${i.ing.map(g=>`${L(g[0])} <b>${g[1]} g</b>`).join(" · ")}${i.inc?` · ${T("sauceCh")} <b>80 g</b>`:""}</div></div>
- ${i.inc?`<div class="inc"><div>${T("inc1")}${T("sauceList")}</div><div class="sw">${T("inc2")}</div><ul>${UI[lang].fries.map(f=>`<li>${f[0]} <b>${f[1]}</b></li>`).join("")}</ul></div>`:""}
+ const desc="<span class=\"dt\">"+i.ing.filter(g=>!(i.inc&&g[0]==="Cartofi prăjiți (pai)")).map(g=>L(g[0]).toLowerCase()).join(", ")+"</span>"+(i.inc?`<div class="ex">${T("incLine")}</div>`:"");
+ const badge=i.post?`<span class="post"><i></i>${L(i.b||"De post")}</span>`:"";
+ const det=`<div><div class="h">${T("ingr")} · ${T("portion").toLowerCase()} ~${i.w} g${i.inc?T("sauce80"):""}</div><div class="ing">${i.ing.map(g=>`${L(g[0])} <b>${g[1]} g</b>`).join(" · ")}${i.inc?` · ${T("sauceCh")} <b>80 g</b>`:""}</div></div>
+ ${i.inc?`<div class="inc2"><div class="ir"><span class="il">${T("incT")}</span><span class="chp g">${T("friesInc")}</span><span class="chp g">${T("sauceInc")}</span></div>
+ <div class="ir"><span class="il">${T("swapT")}</span>${UI[lang].fries.map((f,n)=>`<span class="chp">${UI[lang].fshort[n]} <b>${f[1].replace(" lei","")}</b></span>`).join("")}</div>
+ <div class="ir"><span class="il">${T("pickT")}</span>${D.sauces.map(x=>`<span class="chp s">${L(x.n)}</span>`).join("")}</div></div>`:""}
  <div><div class="h">${T("all")}</div><div class="al">${chips(i.al)}${i.inc?`<span class="sos">${T("depSauce")}</span>`:""}</div></div>
- <div><div class="h">${T("nutP")}${i.inc?T("nutNoSauce"):""}</div>${nut(i)}</div></article>`;
+ <div><div class="h">${T("nutP")}${i.inc?T("nutNoSauce"):""}</div>${nut(i)}</div>`;
+ return row(i.i,L(i.n),desc,i.p?`${i.p} ${T("lei")}`:"",badge,det);
 }
 function sauce(s){
- return `<article class="card"><div class="top">${icon("cup")}<div class="nm">${L(s.n)}<small>${L(s.d)}</small>${s.post?`<span class="post"><i></i>${T("post")}</span>`:""}</div></div>
- <div><div class="h">${T("all")}</div><div class="al">${chips(s.al)}</div></div>
- <div><div class="h">${T("nut80")}</div>${nut(s)}</div></article>`;
+ const det=`<div><div class="h">${T("all")}</div><div class="al">${chips(s.al)}</div></div><div><div class="h">${T("nut80")}</div>${nut(s)}</div>`;
+ return row("cup",L(s.n),L(s.d),`4 ${T("lei")}`,s.post?`<span class="post"><i></i>${T("post")}</span>`:"",det);
 }
 const SOUPS=["Rădăuțeană","De burtă","De fasole de post","De afumătură"];
 function ciorba(){
- return `<article class="card"><div class="top">${icon("bowl")}<div class="nm">${L("Ciorba zilei")}<small>${T("soupSmall")}</small></div><div class="pr">26 ${T("lei")}</div></div>
- <div><div class="h">${T("soupRot")}</div><div class="ing">${SOUPS.map(L).join(" · ")}</div></div>
- <div><div class="h">${T("all")}</div><div class="al"><span class="sos">${T("soupAl")}</span></div></div>
- <div class="inc">${T("soupInc")}</div></article>`;
+ const det=`<div><div class="h">${T("all")}</div><div class="al"><span class="sos">${T("soupAl")}</span></div></div><div class="inc">${T("soupInc")}</div>`;
+ return row("bowl",L("Ciorba zilei"),T("rot")+SOUPS.map(x=>L(x).toLowerCase()).join(", "),`26 ${T("lei")}`,"",det);
 }
+let K=0;
+const catH=(t,k)=>`<div class="cat2" data-c="${k}"><span class="bk"></span><h2>${t}</h2><span class="ln"></span><span class="no">${String(++K).padStart(2,"0")}</span></div>`;
+document.addEventListener("click",e=>{const r=e.target.closest(".row2");if(r){const it=r.parentElement;const o=it.classList.toggle("open");r.setAttribute("aria-expanded",o)}});
+document.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.classList&&e.target.classList.contains("row2")){e.preventDefault();e.target.click()}});
 const hit=(q,...ss)=>!q||ss.some(s=>norm(s).includes(q)||norm(L(s)).includes(q));
 function paint(){
  document.documentElement.lang=lang;document.title=T("title");
- $("#tag").innerHTML=T("tag");$("#q").placeholder=T("search");$("#note").innerHTML=T("note");$("#foot").textContent=T("foot");$("#calltx").textContent=T("call");$("#call").setAttribute("aria-label",T("call"));
+ $("#tag").innerHTML=T("tag");$("#q").placeholder=T("search");$("#note").innerHTML=T("note");$("#foot").textContent=T("foot");$("#calltx").textContent=T("call");$("#deliv").innerHTML=T("deliv");$("#call").setAttribute("aria-label",T("call"));
  $("#cats").innerHTML=names.map(c=>`<button class="chip" data-c="${c}">${L(c)}</button>`).join("");
  document.querySelectorAll("#lang button").forEach(b=>{const on=b.dataset.l===lang;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)});
  render();
 }
 function render(){
- const q=norm($("#q").value.trim());let h="";
+ const q=norm($("#q").value.trim());let h="";K=0;
  document.querySelectorAll("#cats .chip").forEach(b=>b.classList.toggle("on",b.dataset.c===cat));
- const all=cat==="Toate";
+ const all=true;
  for(const c of D.cats){
   if(!all&&cat!==c.c)continue;
   const f=c.items.filter(i=>hit(q,i.n,...i.ing.map(g=>g[0])));
-  if(f.length)h+=`<div class="cat">${L(c.c)}</div>${c.note?`<div class="note2">${T("postNote")}</div>`:""}<div class="grid">${f.map(card).join("")}</div>`;
+  if(f.length)h+=`${catH(L(c.c),c.c)}${c.note?`<div class="note2">${T("postNote")}</div>`:""}<div class="list2">${f.map(card).join("")}</div>`;
  }
- if((all||cat===CIORBA)&&hit(q,"Ciorba zilei","Rădăuțeană","De burtă","De fasole de post","De afumătură","ciorba radauteana burta fasole afumatura"))h+=`<div class="cat">${L(CIORBA)}</div><div class="grid">${ciorba()}</div>`;
- if(all||cat===SAUCE_CAT){const f=D.sauces.filter(s=>hit(q,s.n,s.d));if(f.length)h+=`<div class="cat">${L("Sosuri")}</div><div class="note2">${T("sauceNote")}</div><div class="grid">${f.map(sauce).join("")}</div>`}
+ if((all||cat===CIORBA)&&hit(q,"Ciorba zilei","Rădăuțeană","De burtă","De fasole de post","De afumătură","ciorba radauteana burta fasole afumatura"))h+=`${catH(L(CIORBA),CIORBA)}<div class="list2">${ciorba()}</div>`;
+ if(all||cat===SAUCE_CAT){const f=D.sauces.filter(s=>hit(q,s.n,s.d));if(f.length)h+=`${catH(L("Sosuri"),SAUCE_CAT)}<div class="note2">${T("sauceNote")}</div><div class="list2">${f.map(sauce).join("")}</div>`}
  $("#list").innerHTML=h||`<div class="empty">${T("empty")}</div>`;
 }
-$("#cats").onclick=e=>{const c=e.target.dataset.c;if(c){cat=c;render()}};
+$("#cats").onclick=e=>{const c=e.target.dataset.c;if(!c)return;cat=c;document.querySelectorAll("#cats .chip").forEach(b=>b.classList.toggle("on",b.dataset.c===c));const t=[...document.querySelectorAll(".cat2")].find(x=>x.dataset.c===c);if(t)t.scrollIntoView({behavior:"smooth",block:"start"})};
 $("#lang").onclick=e=>{const l=e.target.dataset.l;if(l&&l!==lang){lang=l;try{localStorage.setItem("gurmand-lang",l)}catch(x){}try{history.replaceState(null,"","#"+l)}catch(x){}paint()}};
 $("#q").oninput=render;paint();
 </script>
