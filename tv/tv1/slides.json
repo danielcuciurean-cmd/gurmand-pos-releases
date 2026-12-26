@@ -1,6 +1,21 @@
 {
   "seconds": 10,
   "slides": [
-    "menu-pizza-26dec.jpg"
+    {
+      "file": "mw9ootg9-5.jpg",
+      "seconds": 15
+    },
+    "mw9ootg9-afisaj-televizoare-gurmand-3-.jpg",
+    "mw9ootg8-1.jpg",
+    {
+      "file": "mw9ootg9-6.jpg",
+      "seconds": 15
+    },
+    "mw9ootg9-afisaj-televizoare-gurmand-4-.jpg",
+    {
+      "file": "mw9ootg9-varianta-b---crispy-strips-negru-galben-.jpg",
+      "seconds": 12
+    },
+    "mweyck6p-snitelcrocant.jpg"
   ]
 }
